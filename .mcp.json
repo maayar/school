@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ClaudeTalkToFigma": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\Users\\BADR\\Desktop\\school\\FigmaMcp\\claude-talk-to-figma-mcp\\dist\\talk_to_figma_mcp\\server.cjs"
+      ],
+      "env": {}
+    }
+  }
+}

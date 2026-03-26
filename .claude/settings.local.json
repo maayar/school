@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(python3:*)",
+      "Bash(node -e \"const fs = require\\(''fs''\\); const data = JSON.parse\\(fs.readFileSync\\(''C:/Users/BADR/AppData/Roaming/Figma/settings.json'', ''utf8''\\)\\); console.log\\(JSON.stringify\\(data.localFileExtensions, null, 2\\)\\)\")",
+      "Bash(test:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell -Command \"New-Item -ItemType Junction -Path ''C:\\\\Users\\\\BADR\\\\Desktop\\\\FigmaMcp'' -Target ''C:\\\\Users\\\\BADR\\\\Desktop\\\\school\\\\FigmaMcp''\")",
+      "Bash(netstat:*)",
+      "Bash(powershell:*)",
+      "Bash(node:*)",
+      "Bash(bun:*)",
+      "mcp__ClaudeTalkToFigma__join_channel",
+      "mcp__ClaudeTalkToFigma__get_pages",
+      "mcp__ClaudeTalkToFigma__get_document_info",
+      "mcp__ClaudeTalkToFigma__create_section",
+      "mcp__ClaudeTalkToFigma__create_frame",
+      "mcp__ClaudeTalkToFigma__create_text",
+      "mcp__ClaudeTalkToFigma__set_corner_radius",
+      "mcp__ClaudeTalkToFigma__get_node_info",
+      "mcp__ClaudeTalkToFigma__resize_node",
+      "mcp__ClaudeTalkToFigma__move_node",
+      "Bash(php:*)",
+      "Bash(cd:*)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(del \"\\\\?\\\\C:\\\\Users\\\\BADR\\\\Desktop\\\\school\\\\nul\")"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "n8n-mcp"
+  ]
+}

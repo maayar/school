@@ -1,0 +1,7 @@
+MSG type: system | sender: N/A
+MSG type: system | sender: N/A
+MSG type: system | sender: N/A
+SENT: export_node_as_image id: 718fdf12-fe95-4c2e-b662-b242a382ce36
+MSG type: broadcast | sender: You
+  -> echo of our command, skip
+MSG type: broadcast | sender: User
